@@ -1,3 +1,11 @@
+// Farlight Expedition — my hand-in for the make.fun best-space-exploration-game-20261204-1200 bounty.
+// A 2D canvas space exploration game: you pilot the survey ship SS Kestrel across the Veil Reach
+// star system, charting seven planets, scanning anomalies, landing, and harvesting resources
+// while fuel and the mission clock run down, with every find recorded in a discovery log.
+// What this program assembles for the judge: the game itself as plain static files under game/,
+// the cover-first screenshots in screenshots/, and a dossier.json summary produced with the
+// vendored make.fun library. Run it locally with MAKEFUN_OUTPUT_DIR=out node main.ts.
+//
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
